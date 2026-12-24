@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7d7df">
+  <title>Birthday Surprise 🎁</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="birthday-page" id="birthdayPage">
+    <div class="background-overlay" aria-hidden="true"></div>
+
+    <div class="sparkles" aria-hidden="true">
+      <span>✦</span>
+      <span>✧</span>
+      <span>✦</span>
+      <span>✧</span>
+      <span>✦</span>
+      <span>✧</span>
+    </div>
+
+    <section class="surprise-card" aria-label="Birthday surprise">
+      <p class="eyebrow">A little surprise for you</p>
+
+      <h1>
+        This a Gift<br>
+        <span>For Nang Haeng</span>
+      </h1>
+
+      <button class="gift-button" id="giftButton" type="button" aria-label="Open birthday gift">
+        <span class="gift-box" aria-hidden="true">
+          <span class="gift-lid"></span>
+          <span class="gift-body"></span>
+          <span class="gift-ribbon-v"></span>
+          <span class="gift-ribbon-h"></span>
+          <span class="gift-bow bow-left"></span>
+          <span class="gift-bow bow-right"></span>
+        </span>
+        <span class="open-label">OPEN 🎁</span>
+      </button>
+
+      <p class="hint">ກົດທີ່ກ່ອງເພື່ອເປີດຂອງຂວັນ ✨</p>
+    </section>
+
+    <div class="confetti-container" id="confettiContainer" aria-hidden="true"></div>
+
+    <div class="flash" id="flash" aria-hidden="true"></div>
+
+    <section class="success-screen" id="successScreen" aria-hidden="true">
+      <div class="success-content">
+        <div class="success-icon">🎉</div>
+        <h2>Surprise!</h2>
+        <p>ຂອງຂວັນກຳລັງຈະເປີດແລ້ວ...</p>
+      </div>
+    </section>
+
+    <section class="birthday-greeting-phase2" id="birthdayGreetingPhase2" aria-hidden="true">
+      <div class="phase2-card">
+        <p class="phase2-small">TODAY IS YOUR SPECIAL DAY</p>
+
+        <div class="phase2-title">
+          <span class="phase2-happy">HAPPY</span>
+          <span class="phase2-birthday">BIRTHDAY</span>
+        </div>
+
+        <div class="phase2-name" id="birthdayName">🎂 Sanda ❤️</div>
+
+        <p class="phase2-message">
+          ໃຫຍ່ອີກປີລະເດະແຫ້ງ<br>
+          ດຽວກະໃຫຍ່ເປັນສາວລະເດ້ ✨
+        </p>
+
+        <div class="phase2-actions">
+          <button class="phase2-music" id="phase2Music" type="button" aria-pressed="false">🎵 Music Off</button>
+          <button class="phase2-next" id="phase2Next" type="button">ກົດເພື່ອຫຼິ້ນເກມຕໍ່ 🎉</button>
+        </div>
+      </div>
+
+      <div class="phase2-balloons" aria-hidden="true">
+        <span class="phase2-balloon b1"></span>
+        <span class="phase2-balloon b2"></span>
+        <span class="phase2-balloon b3"></span>
+        <span class="phase2-balloon b4"></span>
+        <span class="phase2-balloon b5"></span>
+        <span class="phase2-balloon b6"></span>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         PHASE 3 — Gift Catch Game
+         ===================================================== -->
+    <section class="phase3-game" id="phase3Game" aria-hidden="true">
+      <div class="phase3-top">
+        <div class="phase3-label">🎁 CATCH THE GIFTS!</div>
+        <div class="phase3-score">GIFTS: <span id="phase3Score">0</span> / 5</div>
+      </div>
+      <p class="phase3-hint">ກົດ/ຄລິກສະເໜີນກ່ອງຂອງຂວັນ 🎁 ສຳລັບເຕັມ 5 ກ່ອງ</p>
+      <div class="phase3-field" id="phase3Field"></div>
+      <div class="phase3-win" id="phase3Win" aria-hidden="true">
+        <div class="phase3-win-card">
+          <div class="phase3-win-icon">🎉🎁</div>
+          <h2>YOU DID IT!</h2>
+          <p>ເກັບຂອງຂວັນຄົບ 5 ກ່ອງແລ້ວ 💖</p>
+          <button id="phase3Next" type="button">ເປົ່າທ່ຽນເລີຍຍ✨</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         PHASE 4 — Make a Birthday Wish
+         ===================================================== -->
+    <section class="phase4-wish" id="phase4Wish" aria-hidden="true">
+      <div class="phase4-stars" aria-hidden="true">
+        <span>✦</span><span>✧</span><span>✦</span><span>·</span><span>✧</span><span>✦</span><span>·</span><span>✧</span>
+      </div>
+
+      <div class="phase4-card">
+        <div class="phase4-top-icon">🎀</div>
+        <p class="phase4-small">A SPECIAL Sanda</p>
+        <h2>MAKE A WISH</h2>
+        <p class="phase4-subtitle">ຫຼັບຕາລະຂໍພອນໃນໃຈ</p>
+
+        <div class="phase4-scene" id="phase4Scene" aria-hidden="true">
+          <div class="phase4-glow"></div>
+          <div class="phase4-sparkles">
+            <span>✦</span><span>✧</span><span>✦</span><span>✧</span>
+          </div>
+          <div class="phase4-cake-wrap">
+            <div class="phase4-flame" id="phase4Flame"><span></span></div>
+            <div class="phase4-candle"></div>
+            <div class="phase4-cake-top"></div>
+            <div class="phase4-cake-body">
+              <span class="phase4-cherry c1">•</span>
+              <span class="phase4-cherry c2">•</span>
+              <span class="phase4-cherry c3">•</span>
+              <span class="phase4-icing"></span>
+            </div>
+            <div class="phase4-plate"></div>
+          </div>
+        </div>
+
+        <button class="phase4-wish-button" id="phase4WishButton" type="button">
+          <span>ເປົ່າທ່ຽນເລີຍຍ</span><strong>✨</strong>
+        </button>
+        <p class="phase4-tap-hint" id="phase4TapHint">ກົດເມື່ອພ້ອມແລ້ວ 💗</p>
+
+        <div class="phase4-result" id="phase4Result" aria-hidden="true">
+          <div class="phase4-result-badge">✨</div>
+          <p class="phase4-result-small">ຄຳຂໍພອນໃກ້ແລ້ວວ</p>
+          <h3>ທ່ຽນດັບແລ້ວວ!</h3>
+          <p>ປີນີ້ດ້າກະໃຫຍ່ຂື້ນອີກປີແລ້ວ<br> ຟັງຄວາມແມ່ຕູ້ແນ່ເດີ້ 💖</p>
+          <button id="phase4Next" type="button">NEXT <span>→</span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         PHASE 5 — Birthday Surprise Gift
+         ===================================================== -->
+    <section class="phase5-surprise" id="phase5Surprise" aria-hidden="true">
+      <div class="phase5-confetti" aria-hidden="true">
+        <span>✦</span><span>✧</span><span>♥</span><span>✦</span><span>·</span><span>✧</span><span>♥</span><span>✦</span>
+      </div>
+      <div class="phase5-paper-burst" id="phase5PaperBurst" aria-hidden="true"></div>
+
+      <div class="phase5-card">
+        <div class="phase5-ribbon">A LITTLE SURPRISE</div>
+        <div class="phase5-heart">♡</div>
+        <p class="phase5-small">JUST FOR Nang Haeng</p>
+        <h2>A LITTLE<br><span>SURPRISE</span></h2>
+        <p class="phase5-subtitle">ມີຂອງຂວັນອີກອັນຖ້າຢູ່ ກົດເລີຍຍ💝</p>
+
+        <div class="phase5-gift-scene" id="phase5GiftScene">
+          <div class="phase5-glow"></div>
+          <div class="phase5-sparkles" aria-hidden="true">
+            <span>✦</span><span>✧</span><span>✦</span><span>✧</span>
+          </div>
+          <button class="phase5-gift" id="phase5Gift" type="button" aria-label="Open your surprise gift">
+            <span class="phase5-lid"></span>
+            <span class="phase5-lid-ribbon"></span>
+            <span class="phase5-box"></span>
+            <span class="phase5-ribbon-v"></span>
+            <span class="phase5-bow left"></span>
+            <span class="phase5-bow right"></span>
+            <span class="phase5-gift-shine">✦</span>
+          </button>
+        </div>
+
+        <button class="phase5-open" id="phase5Open" type="button">OPEN YOUR SURPRISE <span>🎁</span></button>
+        <p class="phase5-hint" id="phase5Hint">ກົດທີ່ກ່ອງເພື່ອເປີດກ່ອງຂອງຂວັນ ✨</p>
+        <p class="phase5-open-note">ຖ້າພ້ອມແລ້ວກະກົດເລີຍຍ 💗</p>
+
+        <div class="phase5-reveal" id="phase5Reveal" aria-hidden="true">
+          <div class="phase5-reveal-icon">🎉</div>
+          <p class="phase5-reveal-small">THIS MOMENT IS ALL YOURS</p>
+          <h3>HAPPY BIRTHDAY!</h3>
+          <p>ປີນີ້ກະເປັນອີກປີທີ່ແຊນກະໃຫຍ່ຂື້ນອີກປີ<br>ກະຂໍໃຫ້ດ້າມີສຸຂະພາບເຂັ້ມແຂງຕັ້ງໃຈຮຽນ ຟັງຄວາມມີ້ ຟັງຄວາມຕູ້ເດີ້ 💖</p>
+          <button id="phase5Next" type="button">NEXT <span>→</span></button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
